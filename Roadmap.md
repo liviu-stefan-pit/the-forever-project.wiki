@@ -4,7 +4,7 @@
 > Dates are targets, not promises — this is a free, fan-made project built in spare time with a lot of AI help.
 > Everything ships as **Experimental** until it has been play-tested.
 
-**Last updated:** 22 November 2026
+**Last updated:** 1 December 2026
 
 ---
 
@@ -12,11 +12,13 @@
 
 | | Milestone | Target | Status |
 |:-:|---|---|---|
-| 🚀 | **Site goes live** — Horde 1–60 routes, addons, About & Credits | **mid-December 2026** | 🔨 In progress |
-| 🧭 | **Alliance routes** — work starts | **1 December 2026** | ⏳ Planned |
-| 🧪 | **Horde 1–20 play-tested** (stretch: 20–40) | **end of December 2026** | ⏳ Planned |
-| ⚔️ | **Horde and Alliance 1–60 fully functional** | **end of February 2027** | ⏳ Planned |
+| 🚀 | **Site live** — Horde 1–60 route, addons, About & Credits | **mid-December 2026** | ✅ Live (announcement to come) |
+| 🧩 | **ForeverGuide** — the guide inside the game | **December 2026** | 🧪 Test build 0.2.0 released |
+| 🧭 | **Alliance routes** | **started November 2026** | 🔨 In progress (1–20 drafted) |
+| 🧪 | **Horde 1–20 play-tested** (stretch: 20–40) | **end of December 2026** | 🔨 In progress |
+| ⚔️ | **Horde and Alliance 1–60 fully functional** | **end of February 2027** | 🔨 Horde 1–60 rebuilt, Alliance started |
 | 💰 | **Gold, professions and other guides** included | **end of March 2027** | 🧪 Experimenting |
+| ⚡ | **Site performance**, above all on phones | **December 2026** | 🔨 In progress |
 | ♻️ | Updates, bug fixes and new experiments | **all the time** | 🔁 Ongoing |
 
 ---
@@ -31,16 +33,25 @@ gantt
 
     section Launch
     Prepare public release           :done,   prep,    2026-11-15, 2026-11-23
-    Site live (mid-December)         :active, live,    2026-11-23, 2026-12-15
-    Go-live                          :milestone, m1,   2026-12-15, 0d
+    Site on its own address          :done,   live,    2026-11-23, 2026-11-26
+    Final checks and announcement    :active, announce, 2026-11-26, 2026-12-15
+    Site performance                 :active, perf,    2026-12-01, 2026-12-31
+    Announced                        :milestone, m1,   2026-12-15, 0d
+
+    section ForeverGuide addon
+    Build 0.1.0                      :done,   fg1,     2026-11-29, 2026-12-01
+    0.2.0 to level 60 released       :milestone, m4,   2026-12-01, 0d
+    In-game testing and fixes        :active, fg2,     2026-12-01, 2026-12-31
 
     section Horde
-    Play-test 1–20                   :        h120,    2026-12-15, 2026-12-31
+    Rebuild as one route 1–60        :done,   hone,    2026-11-27, 2026-12-01
+    Play-test 1–20                   :active, h120,    2026-12-01, 2026-12-31
     Play-test 20–40 (stretch)        :        h2040,   2026-12-20, 2026-12-31
     Horde 1–60 fully functional      :        h60,     2027-01-01, 2027-02-28
 
     section Alliance
-    Alliance routes                  :        a1,      2026-12-01, 2027-02-28
+    Draft 1–20                       :active, a1,      2026-11-27, 2026-12-31
+    20–40 and 40–60                  :        a2,      2027-01-01, 2027-02-28
     Both factions ready              :milestone, m2,   2027-02-28, 0d
 
     section Extra guides
@@ -52,40 +63,60 @@ gantt
 
 ## The plan in detail
 
-### 🚀 1. Go live — *mid-December 2026*
+### 🚀 1. Go live — *live, announcement by mid-December 2026*
 
-- [x] Horde 1–60 routes in two paces: **Balanced** and **Speedrun**
+- [x] Horde 1–60 as **one route** from any starting zone, solo or with dungeons (it replaced the separate Balanced and Speedrun paces)
 - [x] Real zone maps, quest details, class/role tips, dungeon toggle
 - [x] Landing page, About & legal, Credits and Addons pages
-- [x] **GuideWebExport** and **AdventureLog** addons on [Releases](https://github.com/liviu-stefan-pit/the-forever-project/releases)
+- [x] Import your character from the game, start at your level, phone transfer
+- [x] Quest colours, catch-up, and a switch to hide completed steps
+- [x] **AdventureLog** and **ForeverGuide** addons on [Releases](https://github.com/liviu-stefan-pit/the-forever-project/releases) (progress sync, formerly GuideWebExport, is now part of AdventureLog)
 - [x] Licence, privacy, AI-use disclosure, contribution rules and PR checks
-- [ ] Hosting on Cloudflare Pages with its own address
-- [ ] Final click-through on desktop and phone, then announce
+- [x] Hosting on Cloudflare Pages at [theforeverproject.app](https://theforeverproject.app)
+- [x] Automated check of the live pages on desktop and phone size; direct links to profile, transfer and quest pages fixed
+- [ ] Faster guides on slow phones *(in progress)*
+- [ ] Announce
 
-### 🧪 2. Play-test Horde — *by the end of December 2026*
+### 🧩 2. ForeverGuide, the guide inside the game — *December 2026*
 
-- [ ] **1–20** fully played through and fixed: Durotar, Mulgore, Tirisfal Glades, Zephras Isle, Silverpine, the Barrens
+- [x] First test build (0.1.0): one step at a time, an arrow to follow, steps that tick themselves
+- [x] 0.2.0: Horde route to 60, live kill and collect counters, class training, new ranks on the action bars, markers over people and monsters
+- [ ] 0.2.0 features tested in the game
+- [ ] Alliance guides
+
+### 🧪 3. Play-test Horde — *by the end of December 2026*
+
+- [x] Zephras Isle, levels 1–14 (one Shaman run, 27 November 2026)
+- [ ] Durotar, Mulgore, Tirisfal Glades, Silverpine and the Barrens played through and fixed
 - [ ] *Stretch goal:* **20–40** played through
 - [ ] Tested routes lose the **Experimental** badge
 - [ ] Recorded runs with **AdventureLog** feed the fixes
 
-### 🧭 3. Alliance routes — *starting 1 December 2026*
+### 🧭 4. Alliance routes — *started November 2026*
 
-- [ ] Alliance starting zones and 1–20
+Work happens on its own branch and is **not on the site yet**. The drafts pass the site build and the route checks, apart from one grind in Elwynn that is slightly too long. None of it has been played yet.
+
+- [x] Alliance quest data and the tools to build and check the routes
+- [x] Research for all four starting lines, which meet in Stormwind at about level 16
+- [x] First draft of 1–20: Elwynn & Westfall, Dun Morogh & Loch Modan, Teldrassil & Darkshore, Zephras Isle, then a shared Redridge 16–20
+- [ ] Review, merge and play-test 1–20
 - [ ] 20–40 and 40–60
 - [ ] Alliance side of the landing page switches from *Coming soon* to *Available*
 
-### ⚔️ 4. Both factions complete — *by the end of February 2027*
+### ⚔️ 5. Both factions complete — *by the end of February 2027*
 
-- [ ] Horde **and** Alliance 1–60 fully functional in both paces
+- [x] Horde 1–60 rebuilt as one connected route
+- [ ] Horde **and** Alliance 1–60 fully functional
 - [ ] Dungeons, class tips and maps for every zone on both sides
 
-### 💰 5. Gold, professions and more — *by the end of March 2027*
+### 💰 6. Gold, professions and more — *by the end of March 2027*
 
 Experiments run in parallel from December; the good ones become part of the site.
 
-- [ ] Gold-making guides
-- [ ] Profession levelling guides
+- [x] First gold plan on the site: big purchases, saving pace, where to earn
+- [x] Profession advice for your race and spec inside the guides
+- [ ] Full gold-making guides
+- [ ] Full profession levelling guides
 - [ ] Other guides that prove useful along the way
 
 ### ♻️ Always
